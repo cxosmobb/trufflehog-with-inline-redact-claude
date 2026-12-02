@@ -22,6 +22,7 @@ var detectorFeatureFlags = map[string]*atomic.Bool{
 	"DuoDetectorEnabled":                       &feature.DuoDetectorEnabled,
 	"EnigmaDetectorEnabled":                    &feature.EnigmaDetectorEnabled,
 	"FigmaV3DetectorEnabled":                   &feature.FigmaV3DetectorEnabled,
+	"GitBookDetectorEnabled":                   &feature.GitBookDetectorEnabled,
 	"GitLabOAuthDetectorEnabled":               &feature.GitLabOAuthDetectorEnabled,
 	"HashiCorpVaultBatchTokenDetectorEnabled":  &feature.HashiCorpVaultBatchTokenDetectorEnabled,
 	"HashiCorpVaultTokenDetectorEnabled":       &feature.HashiCorpVaultTokenDetectorEnabled,
