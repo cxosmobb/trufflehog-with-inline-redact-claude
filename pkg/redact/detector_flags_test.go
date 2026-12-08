@@ -31,6 +31,7 @@ var detectorFeatureFlags = map[string]*atomic.Bool{
 	"InfisicalDetectorEnabled":                 &feature.InfisicalDetectorEnabled,
 	"KongKonnectDetectorEnabled":               &feature.KongKonnectDetectorEnabled,
 	"LobDetectorEnabled":                       &feature.LobDetectorEnabled,
+	"LoopsDetectorEnabled":                     &feature.LoopsDetectorEnabled,
 	"MSTeamsWebhookV2DetectorEnabled":          &feature.MSTeamsWebhookV2DetectorEnabled,
 	"NewRelicBrowserKeyDetectorEnabled":        &feature.NewRelicBrowserKeyDetectorEnabled,
 	"NewRelicInsightsInsertKeyDetectorEnabled": &feature.NewRelicInsightsInsertKeyDetectorEnabled,
