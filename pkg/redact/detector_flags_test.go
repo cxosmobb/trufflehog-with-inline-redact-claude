@@ -43,6 +43,8 @@ var detectorFeatureFlags = map[string]*atomic.Bool{
 	"OpenRouterDetectorEnabled":                &feature.OpenRouterDetectorEnabled,
 	"PgAnalyzeReadKeyDetectorEnabled":          &feature.PgAnalyzeReadKeyDetectorEnabled,
 	"PineconeDetectorEnabled":                  &feature.PineconeDetectorEnabled,
+	"ProntunoApiKeyDetectorEnabled":            &feature.ProntunoApiKeyDetectorEnabled,
+	"ProntunoSmtpPasswordDetectorEnabled":      &feature.ProntunoSmtpPasswordDetectorEnabled,
 	"RedHatPyxisDetectorEnabled":               &feature.RedHatPyxisDetectorEnabled,
 	"ResendDetectorEnabled":                    &feature.ResendDetectorEnabled,
 	"RevDetectorEnabled":                       &feature.RevDetectorEnabled,
